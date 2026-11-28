@@ -5,7 +5,7 @@
 <h1 align="center">AquaResQ</h1>
 <p align="center"><b>Multi-Pond Aquaculture Emergency Intelligence &amp; Resource Optimization System</b></p>
 <p align="center">
-  <a href="https://github.com/rohitbandi0311-afk/AquaResQ/blob/main/3d-experience.html"><img alt="Explore 3D farm experience" src="https://img.shields.io/badge/✦_EXPLORE-INTERACTIVE_3D_FARM-0F8B8D?style=for-the-badge"></a>
+  <a href="https://aqua-res-q.vercel.app/3d-experience.html"><img alt="Explore 3D farm experience" src="https://img.shields.io/badge/✦_EXPLORE-INTERACTIVE_3D_FARM-0F8B8D?style=for-the-badge"></a>
 </p>
 <p align="center"><sub>Orbit the simulated farm · Explore pond profiles · Inspect the backup-power network</sub></p>
 
