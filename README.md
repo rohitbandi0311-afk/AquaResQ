@@ -2,6 +2,14 @@
 
 # 🌊 AquaResQ
 
+<p align="center">
+  <a href="https://aqua-res-q.vercel.app/3d-experience.html">
+    <img src="aquaresq-3d-hero.svg" alt="AquaResQ animated isometric 3D shrimp farm with ponds, aerators and backup generator" width="100%">
+  </a>
+</p>
+
+<p align="center"><b>▶ Click the animated farm preview to open the live interactive 3D experience.</b></p>
+
 ### Multi-Pond Aquaculture Emergency Intelligence & Resource Optimization
 
 **When the power goes out, help farmers decide how to use limited backup power across their ponds.**
