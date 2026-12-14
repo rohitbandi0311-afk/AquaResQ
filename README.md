@@ -1,229 +1,267 @@
-<p align="center">
-  <img src="banner.png" alt="AquaResQ: plan backup power for multi-pond shrimp farms" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">AquaResQ</h1>
-<p align="center"><b>Multi-Pond Aquaculture Emergency Intelligence &amp; Resource Optimization System</b></p>
-<p align="center">
-  <a href="https://aqua-res-q.vercel.app/3d-experience.html"><img alt="Explore 3D farm experience" src="https://img.shields.io/badge/✦_EXPLORE-INTERACTIVE_3D_FARM-0F8B8D?style=for-the-badge"></a>
-</p>
-<p align="center"><sub>Orbit the simulated farm · Explore pond profiles · Inspect the backup-power network</sub></p>
+# 🌊 AquaResQ
 
-<p align="center">
-  <a href="https://aqua-res-q.vercel.app/"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-aqua--res--q.vercel.app-0F8B8D?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://aquaresq-backend.onrender.com/docs"><img alt="API docs" src="https://img.shields.io/badge/API%20docs-FastAPI-10A56B?style=for-the-badge&logo=fastapi&logoColor=white"></a>
-</p>
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-0A1F3C?logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-backend-0F8B8D?logo=fastapi&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-18-0A1F3C?logo=react&logoColor=61DAFB">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-6-0F8B8D?logo=vite&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-48%20backend%20%2B%203%20frontend%20passing-10A56B">
-  <img alt="Status" src="https://img.shields.io/badge/status-planning%20prototype-D9962B">
-</p>
+### Multi-Pond Aquaculture Emergency Intelligence & Resource Optimization
 
-<p align="center">
-  Team <b>Rohith&#39;s team</b> · <a href="https://iqoobuilderscup.reskilll.com/">iQOO Builders Cup — India Edition</a> · Track: Open Innovation
-</p>
+**When the power goes out, help farmers decide how to use limited backup power across their ponds.**
 
-> **Honest scope.** AquaResQ is a software-only **planning and decision-support prototype**. It runs on **simulated and user-entered inputs**. It does **not** read live sensors, does **not** control generators or aerators, does **not** predict mortality, and its parameters are **not field-calibrated**. It does not replace qualified aquaculture expertise.
+[![Open Live App](https://img.shields.io/badge/OPEN-LIVE%20APPLICATION-0F9D8A?style=for-the-badge&logo=vercel&logoColor=white)](https://aqua-res-q.vercel.app/)
+[![Explore Interactive 3D Farm](https://img.shields.io/badge/EXPLORE-INTERACTIVE%203D%20FARM-E6A23C?style=for-the-badge)](https://aqua-res-q.vercel.app/3d-experience.html)
+[![API Documentation](https://img.shields.io/badge/VIEW-API%20DOCUMENTATION-2563EB?style=for-the-badge)](https://aquaresq-backend.onrender.com/docs)
+
+**iQOO Builders Cup · India Edition · Open Innovation**  
+**Team:** Rohith's team · **Team code:** DGD47R · **Team leader:** Bandi Rohith
+
+</div>
 
 ---
 
-## The problem
+## ✨ Explore AquaResQ in 3D
 
-Shrimp ponds depend on aerators to keep dissolved oxygen (DO) up, and aerators run on electricity. When power fails and a **limited backup generator** (kW) with **limited fuel** (kWh) cannot run every aerator, a farm with several ponds has to choose which ponds to power. Ponds differ in starting oxygen, depth and shrimp biomass, so the choice is not obvious, and a single-pond oxygen alarm does not show the trade-offs across ponds.
+The interactive 3D farm is the visual entry point to the AquaResQ concept. It lets evaluators explore a simulated shrimp farm and inspect how ponds, aerators and backup power relate to one another.
 
-## What AquaResQ does
+<p align="center">
+  <a href="https://aqua-res-q.vercel.app/3d-experience.html">
+    <img src="https://img.shields.io/badge/▶%20LAUNCH%203D%20FARM-Drag%20to%20orbit%20%7C%20Scroll%20to%20zoom-087F83?style=for-the-badge&labelColor=092229" alt="Launch the interactive 3D farm">
+  </a>
+</p>
 
-1. You enter each pond's size, depth, starting oxygen, shrimp weight and aerator details, plus outage length, generator capacity and fuel energy.
-2. It **estimates how oxygen changes** in every pond during the outage (documented mass-balance model).
-3. It **checks every combination** of aerator allocations against power and fuel limits.
-4. It **compares three strategies** on identical inputs and explains the result, including the trade-offs.
+**Inside the 3D experience:**
+- **Orbit and zoom:** drag to rotate around the farm and scroll to zoom in or out.
+- **Explore ponds:** select a pond to inspect its role in the emergency scenario.
+- **Animated aerators:** rotating aerator blades bring the farm scene to life.
+- **Backup generator:** inspect the simulated generator and its resource constraints.
+- **Glowing power connections:** follow the visual links between the generator and ponds.
+- **Live scene motion:** subtle water illumination and floating data particles animate the environment.
 
-<p align="center"><img src="workflow.png" alt="AquaResQ planning workflow" width="92%"></p>
+> **Tip for evaluators:** Open the 3D farm link above, drag to orbit, scroll to zoom, then select each pond and the backup generator. The 3D scene is an interactive explainer; the planning calculations are available in the main application.
 
-### Features
+---
+
+## 🚨 The problem
+
+Shrimp ponds depend on aerators to maintain dissolved oxygen (DO). Aerators need electricity. During a power outage, a farm may have several ponds but only a limited backup generator and limited fuel.
+
+Farmers must decide which pond aerators can be powered first. Each pond can have different starting oxygen, depth and shrimp biomass. Looking at one pond at a time does not reveal the trade-offs across the whole farm.
+
+## 💡 The AquaResQ approach
+
+AquaResQ is a software-based planning and decision-support prototype for multi-pond emergency scenarios.
+
+1. **Enter the scenario:** provide pond dimensions, depth, starting dissolved oxygen, shrimp biomass and aerator details.
+2. **Set outage constraints:** specify outage duration, generator capacity and available fuel energy.
+3. **Estimate oxygen trends:** run a documented dissolved-oxygen mass-balance model for each pond.
+4. **Compare allocations:** evaluate feasible whole-pond aerator combinations against generator power and fuel limits.
+5. **Review the trade-offs:** compare three strategies and inspect the reasons behind the suggested allocation.
+
+<p align="center">
+  <img src="workflow.png" alt="AquaResQ workflow from pond inputs to strategy comparison" width="92%">
+</p>
+
+## 🧭 Main application
+
+| Experience | Link | What to explore |
+|---|---|---|
+| Main application | [Open AquaResQ](https://aqua-res-q.vercel.app/) | Enter pond and outage inputs; run simulations and compare strategies |
+| Interactive 3D farm | [Launch 3D experience](https://aqua-res-q.vercel.app/3d-experience.html) | Orbit the farm, zoom, select ponds and inspect the generator |
+| Backend service | [Open API service](https://aquaresq-backend.onrender.com/) | Check backend availability |
+| API documentation | [Open FastAPI docs](https://aquaresq-backend.onrender.com/docs) | Inspect and try available API endpoints |
+| Source code | [GitHub repository](https://github.com/rohitbandi0311-afk/AquaResQ) | Review implementation and project documentation |
+
+**Deployment note:** The frontend and backend are deployed separately. The main application calls the backend for simulation and optimization requests. If the backend is waking from an idle state, wait briefly, then reload the main application.
+
+## ⚙️ Core capabilities
 
 - Multi-pond planning with editable pond profiles (three ponds in the current UI)
-- Outage scenarios from 1 to 24 hours with a configurable oxygen alert level
-- Dissolved-oxygen trajectories and a "pond to review first" ranking with reasons
-- Exhaustive generator allocation under kW and kWh constraints (2<sup>n</sup> whole-pond aerator subsets)
-- Strategy comparison: no generator, highest-initial-risk-first, and AquaResQ-optimized, with Pareto relations and rejected-option counts
-- English and Telugu interface, large-text mode, voice guidance, CSV scenario report
+- Outage scenarios from 1 to 24 hours and a configurable oxygen alert threshold
+- Dissolved-oxygen trajectories and a pond-risk review ranking with explanations
+- Exhaustive generator allocation under kW and kWh constraints (2ⁿ whole-pond aerator subsets)
+- Comparison of no-generator, highest-initial-risk-first and AquaResQ-optimized strategies
+- Pareto comparisons, rejected-option counts and explainable trade-offs
+- English and Telugu interface, large-text mode, voice guidance and CSV scenario report
 
-## Screenshots
+## 🖥️ Application preview
 
-> Planning example with simulated data. Not live pond readings.
+> The following screenshots show the planning interface using simulated example data, not live pond readings.
 
 | Farm overview | Pond management |
 |---|---|
-| <img src="overview.png" alt="Farm overview"> | <img src="ponds.png" alt="Pond management"> |
+| <img src="overview.png" alt="AquaResQ farm overview"> | <img src="ponds.png" alt="AquaResQ pond management"> |
 
 | Power and backup | Generator limits |
 |---|---|
-| <img src="power-and-backup.png" alt="Power and backup"> | <img src="generator-limits.png" alt="Generator limits"> |
+| <img src="power-and-backup.png" alt="Power and backup settings"> | <img src="generator-limits.png" alt="Generator limits"> |
 
-| Strategy comparison | Final generator plan |
+| Strategy comparison | Generator plan |
 |---|---|
-| <img src="strategy-comparison.png" alt="Strategy comparison"> | <img src="generator-plan.png" alt="Final generator plan"> |
+| <img src="strategy-comparison.png" alt="Strategy comparison"> | <img src="generator-plan.png" alt="Final generator allocation plan"> |
 
-## Example result (simulated critical scenario)
+## 📊 Example result — simulated critical scenario
 
-3 ponds, 12 h outage, 4 kW generator, 48 kWh fuel, 4.0 mg/L protection threshold. Aerator packages need 6 kW in total, so one pond stays unpowered.
+**Scenario:** 3 ponds · 12-hour outage · 4 kW generator · 48 kWh fuel · 4.0 mg/L protection threshold. Aerator packages require 6 kW in total, so all ponds cannot be powered simultaneously.
 
 | Metric | No generator | Highest initial risk first | **AquaResQ optimized** |
-|---|---|---|---|
-| Ponds powered | none | P2, P1 | P1, P3 |
-| Integrated oxygen deficit (mg/L·h, lower is better) | 89.28 | 36.24 | **23.60** |
-| Pond-hours at or below threshold (h, lower is better) | 35.35 | **12.99** | 19.29 |
-| Worst-pond minimum DO (mg/L, higher is better) | 0.00 | 0.00 | **1.33** |
+|---|---:|---:|---:|
+| Ponds powered | None | P2, P1 | P1, P3 |
+| Integrated oxygen deficit (mg/L·h; lower is better) | 89.28 | 36.24 | **23.60** |
+| Pond-hours at or below threshold (h; lower is better) | 35.35 | **12.99** | 19.29 |
+| Worst-pond minimum DO (mg/L; higher is better) | 0.00 | 0.00 | **1.33** |
 | Ponds crossing the threshold | 3 of 3 | 3 of 3 | 3 of 3 |
 
-AquaResQ is **not** claimed to win on every metric: the risk-first rule has fewer pond-hours below the threshold, and all three strategies are mutually non-dominated. Where strategies tie, the software reports them as equal. These are simulated results, not evidence of real-farm performance.
+**We report trade-offs honestly:** AquaResQ has the lowest integrated oxygen deficit in this example, while the risk-first strategy has fewer pond-hours at or below the threshold. The strategies are mutually non-dominated in this scenario. These are simulated outputs, not proof of real-farm performance.
 
-## Oxygen model
+## 🧪 Oxygen model
 
-Each pond is treated as one well-mixed volume with constant rates during the outage:
+Each pond is represented as a well-mixed volume with constant rates during the outage:
 
-$$\frac{dC}{dt} = P + K\,(C_s - C) + S - Q_w - Q_s - Q_r$$
+$$
+\frac{dC}{dt}=P+K(C_s-C)+S-Q_w-Q_s-Q_r
+$$
 
 | Symbol | Meaning |
 |---|---|
-| C, C<sub>s</sub> | dissolved oxygen, saturation DO (mg/L) |
-| P | photosynthetic input (mg/L/h) |
-| K | natural reaeration coefficient (1/h) |
-| S | mechanical aeration, only when the pond's package is powered (mg/L/h) |
-| Q<sub>w</sub>, Q<sub>s</sub> | water-column and sediment oxygen demand (mg/L/h) |
-| Q<sub>r</sub> | shrimp respiration, from biomass and pond volume (mg/L/h) |
+| C, Cₛ | Dissolved oxygen and saturation DO (mg/L) |
+| P | Photosynthetic input (mg/L/h) |
+| K | Natural reaeration coefficient (1/h) |
+| S | Mechanical aeration input when the pond's aerator package is powered (mg/L/h) |
+| Qw, Qs | Water-column and sediment oxygen demand (mg/L/h) |
+| Qr | Shrimp respiration estimated from biomass and pond volume (mg/L/h) |
 
-The code applies the exact solution of this linear equation at each step. Parameter defaults are illustrative placeholders, not field-calibrated values. See [`MODEL_ASSUMPTIONS.md`](aquaresq_starter/aquaresq/MODEL_ASSUMPTIONS.md), [`MODEL_LIMITATIONS.md`](aquaresq_starter/aquaresq/MODEL_LIMITATIONS.md) and [`SCIENTIFIC_AUDIT.md`](aquaresq_starter/aquaresq/SCIENTIFIC_AUDIT.md).
+The implementation applies the exact solution of this linear equation at each step. Default parameters are illustrative placeholders, not field-calibrated values.
 
-<p align="center"><img src="oxygen-model-example.png" alt="Worked oxygen example" width="92%"></p>
+Further reading: [Model assumptions](aquaresq_starter/aquaresq/MODEL_ASSUMPTIONS.md) · [Model limitations](aquaresq_starter/aquaresq/MODEL_LIMITATIONS.md) · [Scientific audit](aquaresq_starter/aquaresq/SCIENTIFIC_AUDIT.md)
 
-## Architecture
+<p align="center">
+  <img src="oxygen-model-example.png" alt="Worked dissolved oxygen model example" width="88%">
+</p>
 
-<p align="center"><img src="architecture.png" alt="AquaResQ architecture" width="96%"></p>
+## 🏗️ Architecture
+
+<p align="center">
+  <img src="architecture.png" alt="AquaResQ system architecture" width="94%">
+</p>
 
 | Layer | Technology |
 |---|---|
-| Front end | React 18, Vite 6, JavaScript, CSS, Lucide icons (deployed on Vercel) |
-| Back end | Python, FastAPI, Pydantic v2, Uvicorn (deployed on Render) |
-| Model | Pure Python: oxygen mass balance, exhaustive subset search, Pareto comparison |
-| Tests | `unittest` with FastAPI `TestClient`; Node.js test runner |
+| Frontend | React 18, Vite 6, JavaScript, CSS and Lucide icons; deployed on Vercel |
+| Backend | Python, FastAPI, Pydantic v2 and Uvicorn; deployed on Render |
+| Simulation | Pure Python oxygen mass-balance model |
+| Optimization | Exhaustive whole-pond subset search and Pareto comparison |
+| Tests | Python unittest / FastAPI TestClient and Node.js test runner |
+| 3D experience | Three.js with OrbitControls |
 
-There is no database and no sensor interface. Scenario state lives in the browser.
-
-### API
+### API endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| GET | `/`, `/health` | Service info and health check |
-| GET | `/demo-scenarios` | List the three preset scenarios |
-| POST | `/demo-scenarios/{id}/run` | Run a preset (simulate + optimize) |
-| POST | `/simulate` | Oxygen trajectories and risk ranking |
-| POST | `/optimize` | Generator allocation and three-strategy comparison |
+| GET | `/`, `/health` | Service information and health check |
+| GET | `/demo-scenarios` | List preset scenarios |
+| POST | `/demo-scenarios/{id}/run` | Run a preset scenario |
+| POST | `/simulate` | Calculate oxygen trajectories and risk ranking |
+| POST | `/optimize` | Compare generator allocations and strategies |
 
-Interactive docs: [`/docs`](https://aquaresq-backend.onrender.com/docs). More examples in [`README_API.md`](aquaresq_starter/aquaresq/backend/README_API.md).
+[Open interactive API documentation](https://aquaresq-backend.onrender.com/docs) · [Backend API examples](aquaresq_starter/aquaresq/backend/README_API.md)
 
-## Run it locally
+## 📱 Mobile relevance
 
-Requirements: Python 3.10+ and Node.js 18+.
+AquaResQ is accessible through a smartphone browser. The interface is designed to make pond and outage inputs, scenario results and emergency planning easier to review on a smaller screen. English and Telugu interface options, large-text mode and voice guidance support accessibility.
+
+The 3D experience also adapts its layout for smaller screens. On supported devices, users can explore the farm by touch and inspect pond and generator information.
+
+## 🚀 Run locally
+
+**Requirements:** Python 3.10+ and Node.js 18+.
 
 ```bash
 git clone https://github.com/rohitbandi0311-afk/AquaResQ.git
 cd AquaResQ/aquaresq_starter/aquaresq
 
-# Backend (terminal 1)
+# Backend — terminal 1
 python -m pip install -r backend/requirements.txt
 cd backend
 python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
 
-# Frontend (terminal 2)
+# Frontend — terminal 2
 cd frontend
 npm ci
 npm run dev
 ```
 
-Open <http://127.0.0.1:5173/>. The API health check is at <http://127.0.0.1:8000/health>. Deployment settings (Render and Vercel, `CORS_ORIGINS`, `VITE_API_BASE_URL`) are described in the [detailed project README](aquaresq_starter/aquaresq/README.md).
+Open <http://127.0.0.1:5173/>. The local API health check is <http://127.0.0.1:8000/health>. Deployment settings, including `CORS_ORIGINS` and `VITE_API_BASE_URL`, are documented in the [detailed project README](aquaresq_starter/aquaresq/README.md).
 
 ### Tests
 
 ```bash
 cd aquaresq_starter/aquaresq/backend
-python -m unittest discover -v          # 48 tests
+python -m unittest discover -v
 
 cd ../frontend
-node --test src/simulationPayload.test.js   # 3 tests
+node --test src/simulationPayload.test.js
 ```
 
-All of the above passed when last run on 12 November 2026. Tests show the software behaves as specified in synthetic scenarios; they do not validate the oxygen estimates against real ponds.
+The repository's last recorded test run reported 48 backend tests and 3 frontend tests passing on 12 November 2026. Tests cover software behaviour in synthetic scenarios; they do not validate the model against real ponds.
 
-## Project structure
+## 📁 Project structure
 
 ```
-aquaresq_starter/aquaresq/
-├── backend/        FastAPI app, oxygen model, optimizer, risk engine, demo scenarios, tests
-├── frontend/       React + Vite interface (English / Telugu)
-├── render.yaml     Render deployment blueprint
-└── *.md            Model assumptions, limitations, scientific audit, setup notes
+AquaResQ/
+├── 3d-experience.html       # Interactive Three.js farm experience
+├── banner.png               # Repository banner
+├── architecture.png         # System architecture
+├── workflow.png             # Planning workflow
+├── aquaresq_starter/
+│   └── aquaresq/
+│       ├── backend/         # FastAPI, oxygen model, optimizer and tests
+│       ├── frontend/        # React + Vite application
+│       └── *.md             # Model notes and setup documentation
+└── README.md
 ```
 
-## Limitations
+## ⚠️ Scope and limitations
 
-- No live sensor integration and no direct generator or aerator control
-- No farm-specific calibration; model parameters are illustrative
-- No validated mortality or survival prediction, and no guarantee of avoided losses
-- Estimates depend on user-entered inputs and stated assumptions
-- The optimizer is exact but exponential in pond count, so it suits small farms
-- Needs expert review and field validation before any operational use
+AquaResQ is currently a **software-only planning and decision-support prototype** that uses simulated and user-entered inputs.
 
-## Roadmap (future scope, not current features)
+- It does not read live dissolved-oxygen sensors.
+- It does not remotely control generators or aerators.
+- It does not provide validated mortality or survival predictions.
+- Model parameters are illustrative and have not been field-calibrated.
+- Outputs depend on user-entered values and documented assumptions.
+- The optimizer is exponential in pond count and is intended for small scenarios.
+- The prototype is not a substitute for qualified aquaculture expertise or field validation.
 
-- [ ] Live dissolved-oxygen sensor input
+## 🛣️ Future roadmap
+
+- [ ] Live dissolved-oxygen sensor integration
 - [ ] Weather and environmental data
-- [ ] Farm-specific calibration with real pond data
-- [ ] Uncertainty estimates
-- [ ] Mobile emergency alerts and historical outage analysis
-- [ ] More advanced optimization (partial loads, scheduling)
-- [ ] Field testing with aquaculture experts and shrimp farmers
+- [ ] Farm-specific calibration using measured pond data
+- [ ] Uncertainty estimates for scenario outputs
+- [ ] Mobile emergency alerts and outage history
+- [ ] Partial-load and time-scheduled generator optimization
+- [ ] Field evaluation with aquaculture experts and shrimp farmers
 
-## Team
+## 👥 Team and challenge
 
-**Rohith&#39;s team**: iQOO Builders Cup team (team code: **DGD47R**). Team leader: **Bandi Rohith**. Competition: **iQOO Builders Cup — India Edition**. Track: **Open Innovation**.
+**Team:** Rohith's team  
+**Team code:** DGD47R  
+**Team leader:** Bandi Rohith  
+**Challenge:** [iQOO Builders Cup — India Edition](https://iqoobuilderscup.reskilll.com/)  
+**Track:** Open Innovation
 
-## References
+## 📚 References
 
-- MPEDA, [Better Management Practices](https://mpeda.gov.in/?page_id=728) (shrimp culture, dissolved oxygen guidance)
-- Boyd, C. E. and Tucker, C. S. (1998), *Pond Aquaculture Water Quality Management*, Springer. <https://doi.org/10.1007/978-1-4615-5407-3>
-- The full project document (with the complete reference list) is submitted with the hackathon entry.
-
-Dashboard photos are illustrative Wikimedia Commons images (CC BY-SA); credits are in [`frontend/public/assets/IMAGE-CREDITS.md`](aquaresq_starter/aquaresq/frontend/public/assets/IMAGE-CREDITS.md).
+- MPEDA — [Better Management Practices](https://mpeda.gov.in/?page_id=728)
+- Boyd, C. E. and Tucker, C. S. (1998). *Pond Aquaculture Water Quality Management*. Springer. [https://doi.org/10.1007/978-1-4615-5407-3](https://doi.org/10.1007/978-1-4615-5407-3)
+- Image credits for illustrative dashboard photos: [IMAGE-CREDITS.md](aquaresq_starter/aquaresq/frontend/public/assets/IMAGE-CREDITS.md)
 
 ---
 
-## iQOO Builders Cup — Open Innovation submission
+<div align="center">
 
-**Project:** AquaResQ  
-**Track:** Open Innovation  
-**Focus:** Smartphone-assisted emergency planning for multi-pond shrimp farms.
+### 🌊 Explore the farm. Understand the risk. Plan the response.
 
-### Evaluator links
+[**OPEN AQUARES Q LIVE**](https://aqua-res-q.vercel.app/) · [**INTERACTIVE 3D EXPERIENCE**](https://aqua-res-q.vercel.app/3d-experience.html) · [**API DOCS**](https://aquaresq-backend.onrender.com/docs)
 
-AquaResQ is deployed as a separate frontend and backend. Please use the links below to explore the complete application:
+*Built for the iQOO Builders Cup · Open Innovation*
 
-1. **Frontend — main application:** https://aqua-res-q.vercel.app/
-2. **Backend — FastAPI service:** https://aquaresq-backend.onrender.com/
-3. **Backend API documentation:** https://aquaresq-backend.onrender.com/docs
-4. **Interactive 3D farm experience:** https://aqua-res-q.vercel.app/3d-experience.html
-
-The frontend sends simulation and optimization requests to the backend API. The backend root/service link can be opened to check that the API is reachable; the API documentation provides an interactive view of the available endpoints. If the backend is waking from an idle state, allow it a short time to initialize, then reload the frontend and try again.
-
-### Mobile relevance
-
-The intended product experience is a smartphone-accessible farm emergency command centre. The interface supports English and Telugu, large-text mode and voice guidance. Farmers can enter pond and outage details on a phone, review simulated dissolved-oxygen trajectories, compare generator-allocation strategies and inspect the resulting plan.
-
-### Scope and evaluation note
-
-This is a software-only planning and decision-support prototype using simulated and user-entered inputs. It does not currently read live pond sensors, control generators or aerators, or provide field-validated mortality predictions. Mobile-first workflows and voice-guided assistance describe the intended phone experience; they should not be interpreted as live sensor or hardware-control capabilities.
-
+</div>
