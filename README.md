@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  Team <b>SKAY</b> · <a href="https://hackathon.adityauniversity.in">HackWithAditya 2026</a> · Aditya University · Theme: AgriTech &amp; Aquaculture
+  Team <b>Rohith&#39;s team</b> · <a href="https://iqoobuilderscup.reskilll.com/">iQOO Builders Cup — India Edition</a> · Track: Open Innovation
 </p>
 
 > **Honest scope.** AquaResQ is a software-only **planning and decision-support prototype**. It runs on **simulated and user-entered inputs**. It does **not** read live sensors, does **not** control generators or aerators, does **not** predict mortality, and its parameters are **not field-calibrated**. It does not replace qualified aquaculture expertise.
@@ -190,7 +190,7 @@ aquaresq_starter/aquaresq/
 
 ## Team
 
-**Team SKAY**: 5 members. Team leader: **Bandi Rohith**. Built for HackWithAditya 2026 (Level 1), Aditya University.
+**Rohith&#39;s team**: iQOO Builders Cup team (team code: **DGD47R**). Team leader: **Bandi Rohith**. Competition: **iQOO Builders Cup — India Edition**. Track: **Open Innovation**.
 
 ## References
 
