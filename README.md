@@ -199,3 +199,31 @@ aquaresq_starter/aquaresq/
 - The full project document (with the complete reference list) is submitted with the hackathon entry.
 
 Dashboard photos are illustrative Wikimedia Commons images (CC BY-SA); credits are in [`frontend/public/assets/IMAGE-CREDITS.md`](aquaresq_starter/aquaresq/frontend/public/assets/IMAGE-CREDITS.md).
+
+---
+
+## iQOO Builders Cup — Open Innovation submission
+
+**Project:** AquaResQ  
+**Track:** Open Innovation  
+**Focus:** Smartphone-assisted emergency planning for multi-pond shrimp farms.
+
+### Evaluator links
+
+AquaResQ is deployed as a separate frontend and backend. Please use the links below to explore the complete application:
+
+1. **Frontend — main application:** https://aqua-res-q.vercel.app/
+2. **Backend — FastAPI service:** https://aquaresq-backend.onrender.com/
+3. **Backend API documentation:** https://aquaresq-backend.onrender.com/docs
+4. **Interactive 3D farm experience:** https://aqua-res-q.vercel.app/3d-experience.html
+
+The frontend sends simulation and optimization requests to the backend API. The backend root/service link can be opened to check that the API is reachable; the API documentation provides an interactive view of the available endpoints. If the backend is waking from an idle state, allow it a short time to initialize, then reload the frontend and try again.
+
+### Mobile relevance
+
+The intended product experience is a smartphone-accessible farm emergency command centre. The interface supports English and Telugu, large-text mode and voice guidance. Farmers can enter pond and outage details on a phone, review simulated dissolved-oxygen trajectories, compare generator-allocation strategies and inspect the resulting plan.
+
+### Scope and evaluation note
+
+This is a software-only planning and decision-support prototype using simulated and user-entered inputs. It does not currently read live pond sensors, control generators or aerators, or provide field-validated mortality predictions. Mobile-first workflows and voice-guided assistance describe the intended phone experience; they should not be interpreted as live sensor or hardware-control capabilities.
+
